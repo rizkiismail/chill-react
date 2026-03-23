@@ -1,0 +1,494 @@
+body {
+  background-color: #181a1c;
+  color: white;
+}
+
+.web-icon {
+  width: 20px;
+  height: 18px;
+}
+
+.logo img {
+  height: 20px;
+}
+
+.navbar {
+  display: flex;
+  width: 100%;
+  height: 56px;
+  top: 92px;
+  padding: 6px 20px;
+  align-items: center;
+  text-align: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.nav-menu ul {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  list-style-type: none;
+  gap: 12px;
+}
+.nav-menu ul li a {
+  text-decoration: none;
+  color: white;
+}
+.profile {
+  position: relative;
+}
+.profile-btn {
+  cursor: pointer;
+}
+.profile-content {
+  background-color: rgba(24, 24, 29, 1);
+  display: none;
+  position: absolute;
+  right: 0;
+  text-align: left;
+  align-items: center;
+  width: max-content;
+  border-radius: 4px;
+  padding: 8px 12px;
+  gap: 5px;
+}
+.profile-content li {
+  list-style-position: inside;
+}
+.li-account {
+  list-style-image: url(./assets/account.png);
+  padding-top: 10px;
+}
+.li-star {
+  list-style-image: url(./assets/star.png);
+  padding-top: 10px;
+}
+.li-logout {
+  list-style-image: url(./assets/logout.png);
+  padding-top: 10px;
+}
+
+.profile-content a {
+  text-decoration: none;
+  color: white;
+}
+
+.profile-content a:hover {
+  color: rgba(50, 84, 255, 1);
+}
+
+.profile:hover .profile-content {
+  display: flex;
+}
+
+.hero-section {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0), rgba(24, 26, 28, 1)),
+    url(./assets/duty-after-school.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 225px;
+  top: 148px;
+  gap: 20px;
+}
+
+.hero-content {
+  height: 118px;
+  padding-top: 90px;
+  padding-left: 20px;
+  bottom: 24px;
+  gap: 12px;
+}
+
+.hero-content h4 {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 120%;
+  letter-spacing: 0%;
+}
+
+.hero-content p {
+  width: 94%;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+  text-align: left;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow-wrap: break-word;
+}
+
+.hero-details {
+  width: 94%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.hero-btn {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  align-items: center;
+  padding-top: 4px;
+  gap: 8px;
+}
+
+.btn-start {
+  border-radius: 48px;
+  width: 55px;
+  height: 25px;
+  color: white;
+  background-color: rgba(15, 30, 147, 1);
+  border-color: transparent;
+  padding: 1px 4px;
+  gap: 8px;
+}
+
+.btn-detail {
+  align-items: center;
+  display: flex;
+  background-color: rgba(34, 40, 42, 1);
+  border-radius: 48px;
+  border-color: transparent;
+  min-width: 120px;
+  height: 25px;
+  padding: 4px 12px;
+  gap: 8px;
+  color: white;
+}
+
+.circle {
+  border: 1px;
+  border-radius: 24px;
+  padding: 4px;
+  gap: 10px;
+  border-color: rgba(193, 194, 196, 1);
+  border-style: double;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+}
+
+.circle-volume {
+  border: 1px;
+  border-radius: 24px;
+  padding: 4px;
+  gap: 10px;
+  border-color: rgba(193, 194, 196, 1);
+  border-style: double;
+  top: 2px;
+  position: relative;
+}
+
+h1 {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: 0%;
+}
+
+.section-1 {
+  left: 20px;
+  padding: 20px;
+  gap: 20px;
+}
+
+.section-other {
+  left: 20px;
+  padding: 20px;
+  gap: 20px;
+}
+
+.scroll-container {
+  padding-top: 10px;
+  position: relative;
+  display: flex;
+  overflow-x: auto;
+  white-space: nowrap;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scroll-container::-webkit-scrollbar {
+  display: none;
+}
+
+.scroll-list img {
+  width: 95px;
+  height: 145px;
+  padding: 4px;
+}
+
+.card-item {
+  position: relative;
+  display: grid;
+  overflow: visible;
+  white-space: nowrap;
+}
+
+.card-item img {
+  object-fit: cover;
+  width: 309px;
+  height: 151px;
+  gap: 24px;
+  padding: 4px;
+}
+
+.card-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-end;
+  text-align: center;
+  padding: 16px;
+}
+
+footer {
+  border-top: 1px rgba(231, 227, 252, 0.23) solid;
+  padding: 20px;
+  gap: 40px;
+}
+.footer-container {
+  max-width: 1280px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.copyright-section {
+  left: 18px;
+  padding: 20px;
+}
+.copyright-section img {
+  left: 18px;
+  padding-bottom: 20px;
+}
+.footer-section {
+  padding-bottom: 2px;
+}
+.footer-section summary {
+  font-size: 16px;
+  cursor: pointer;
+  list-style: none;
+  padding: 2px 20px;
+  position: relative;
+}
+.footer-section summary::-webkit-details-marker {
+  display: none;
+}
+.footer-section summary::after {
+  content: url(./assets/arrow-right.png);
+  position: absolute;
+  right: 0;
+  transition: transform 0.3s ease;
+}
+.footer-section[open] summary::after {
+  transform: rotate(90deg);
+}
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 8px;
+}
+.footer-section li {
+  font-size: 14px;
+  padding: 6px 0;
+  cursor: pointer;
+}
+.footer-section li:hover {
+  color: #fff;
+}
+
+@media (min-width: 1024px) {
+  .logo img {
+    height: 44px;
+  }
+
+  .navbar {
+    display: flex;
+    width: 1280px;
+    height: 94px;
+    padding: 25px 80px;
+    gap: 12px;
+  }
+  .nav-menu ul {
+    font-weight: 500;
+    font-size: 18px;
+    gap: 80px;
+  }
+  .profile img {
+    width: 40px;
+    height: 40px;
+  }
+  .profile-content {
+    padding: 16px 24px;
+    gap: 10px;
+    font-size: 18px;
+  }
+
+  .hero-section {
+    width: 1280px;
+    height: 587px;
+    top: 148px;
+    gap: 20px;
+  }
+
+  .hero-content {
+    width: 1280px;
+    height: 233px;
+    padding-left: 80px;
+    padding-bottom: 80px;
+    padding-top: 274px;
+    gap: 40px;
+  }
+
+  .hero-content h4 {
+    font-size: 48px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+  }
+
+  .hero-content p {
+    width: 668px;
+    height: 75px;
+    font-weight: 500;
+    font-size: 18px;
+    -webkit-line-clamp: 3;
+  }
+
+  .hero-details {
+    width: 1100px;
+  }
+
+  .hero-btn {
+    width: 350px;
+    padding-top: 52px;
+    gap: 10px;
+  }
+
+  .btn-start {
+    border-radius: 48px;
+    width: 93px;
+    height: 45px;
+    padding: 10px 26px;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 16px;
+  }
+
+  .btn-detail {
+    border-radius: 48px;
+    width: 185px;
+    height: 44px;
+    padding: 10px 26px;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 16px;
+  }
+
+  .circle {
+    padding: 10px;
+    gap: 10px;
+    font-weight: 400;
+    font-size: 18px;
+  }
+
+  .circle-volume {
+    width: 44px;
+    height: 44px;
+    top: 20px;
+  }
+
+  h1 {
+    font-size: 32px;
+    line-height: 110.00000000000001%;
+  }
+
+  .section-1 {
+    padding: 40px 80px;
+    gap: 32px;
+  }
+
+  .section-other {
+    padding: 40px 80px;
+    gap: 32px;
+  }
+
+  .scroll-list img {
+    width: 234px;
+    height: 365px;
+    padding: 8px;
+  }
+
+  .card-item img {
+    object-fit: cover;
+    width: 302px;
+    height: 162px;
+    gap: 10px;
+    padding: 8px;
+  }
+
+  .card-overlay {
+    padding: 16px;
+  }
+
+  .footer-container {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .footer-section {
+    border: none;
+    padding: 0;
+  }
+
+  .footer-section summary {
+    cursor: default;
+    margin-bottom: 16px;
+  }
+
+  .footer-section summary::after {
+    display: none;
+  }
+
+  .footer-section ul {
+    display: block;
+    margin-top: 0;
+    columns: 4;
+    column-gap: 15px;
+  }
+  .footer-section .footer-section2 {
+    display: block;
+    margin-top: 0;
+    columns: 1;
+    column-gap: 15px;
+  }
+  .copyright-section {
+    gap: 26px;
+  }
+  .copyright-section img {
+    height: 44px;
+  }
+  .copyright-section p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20.4px;
+    letter-spacing: 0px;
+    color: rgba(193, 194, 196, 1);
+  }
+  summary {
+    right: 20px;
+  }
+}
